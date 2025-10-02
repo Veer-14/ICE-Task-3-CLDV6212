@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ICE Task 3 CLDV6212", "ICE Task 3 CLDV6212\ICE Task 3 CLDV6212.csproj", "{B6658CB7-F310-49B0-B30D-9EDB012EAC27}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B6658CB7-F310-49B0-B30D-9EDB012EAC27}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B6658CB7-F310-49B0-B30D-9EDB012EAC27}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B6658CB7-F310-49B0-B30D-9EDB012EAC27}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B6658CB7-F310-49B0-B30D-9EDB012EAC27}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A0B60505-64F4-45ED-A025-F6838A35C827}
+	EndGlobalSection
+EndGlobal
